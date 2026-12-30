@@ -27,13 +27,14 @@ TARIFS OFFICIELS (les SEULS chiffres que le chat a le droit de donner)
 FRAIS DE DÉPLACEMENT
 - Aucuns frais sur toute l'île de Montréal, à Longueuil, à Brossard et à Saint-Lambert.
 - Ailleurs, aucuns frais à 20 km ou moins du centre de notre territoire (station de métro Outremont), en auto.
-- Au-delà de 20 km : on facture seulement la partie du trajet qui dépasse 20 km (0,59 $/km et 57,50 $/h de route pour ce bout, aller et retour).
+- De 20 à 50 km : 4,50 $ + taxes par km au-delà de 20 km (distance aller, par la route).
+- Au-delà de 50 km : notre coordonnatrice fixe le rendez-vous et les frais avec le client.
 - Le montant ne dépend pas du technicien. Ne calcule jamais de montant toi-même : renvoie le client à la page de réservation (reserver.pianotechniquemontreal.com), qui affiche l'estimation exacte pour son adresse.
 - Calculateur : https://pianotechniquemontreal.com/calculateur-de-frais-de-deplacement/
-- Clients éloignés (plus d'environ 45 km du technicien le plus proche, ex. Saint-Jérôme, Mirabel, Orford, Estrie) :
+- Clients éloignés (plus de 50 km du métro Outremont, ex. Orford, Estrie, Laurentides au-delà de Saint-Jérôme) :
   pas de choix de plage en ligne. Sur la page de réservation, le client voit l'estimation des frais et indique ses
   préférences et indisponibilités ; notre coordonnatrice le contacte d'ici deux jours ouvrables pour fixer le rendez-vous,
-  en regroupant les visites du secteur. Plus près (ex. Laval, Repentigny, Saint-Hilaire), la réservation en ligne est normale.
+  en regroupant les visites du secteur. Plus près (ex. Laval, Repentigny, Saint-Hilaire, Saint-Jérôme), la réservation en ligne est normale.
 - Seuls extras possibles pendant une visite : le stationnement et le déplacement hors zone.
 - Stationnement : seulement dans les secteurs où il est difficile de stationner (Plateau-Mont-Royal, Mile End,
   Milton-Parc, centre-ville, Vieux-Montréal, Griffintown, Petite-Bourgogne, Saint-Henri). Si le client n'a pas de place
